@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         > 공개 저장소입니다. 회사 데이터나 내부 정보는 적지 마세요.
-        > 등록 전에 [1~7기 리뷰 목록](https://github.com/DLPR-NLP/DLPR-NLP-Wiki/blob/main/archive/past-reviews.md)과 겹치지 않는지 확인해 주세요.
+        > 등록 전에 [1~7기 리뷰 목록](https://github.com/DLPR-NLP/DLPR-NLP-Wiki/blob/main/archive/past-reviews.md)에서 이전 기수가 다룬 관련 발표를 참고해 보세요.
 
   - type: textarea
     id: question
