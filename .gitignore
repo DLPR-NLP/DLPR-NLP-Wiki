@@ -24,13 +24,9 @@ datasets/
 *.parquet
 *.arrow
 
-# 논문 원본 PDF (slides/의 발표 PDF는 허용)
+# 논문 원본 PDF (slides/ 안의 발표 자료는 허용)
 *.pdf
-!slides/*.pdf
-
-# 발표 원본
-*.pptx
-*.key
+!slides/**/*.pdf
 
 # Python / Jupyter
 __pycache__/

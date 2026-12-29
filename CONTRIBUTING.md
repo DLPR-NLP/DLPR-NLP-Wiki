@@ -22,7 +22,7 @@ Git을 몰라도 웹에서 업로드만 하면 됩니다. 이 문서 하나만 �
 notes/<내 이름>/                       주제노트
 notes/<내 이름>/img/                   노트에 쓰는 이미지
 experiments/<내 이름>/<노트와 같은 이름>/  실험 코드
-slides/                                본 발표 PDF
+slides/                                본 발표 자료 (선택, 형식 자유)
 ```
 
 - `<내 이름>`은 영문 소문자 이름이나 GitHub 아이디로 합니다. (예: `hong`)
@@ -35,7 +35,7 @@ slides/                                본 발표 PDF
 | :--- | :--- | :--- |
 | 주제노트 | `notes/<이름>/YYYYMMDD_주제.md` | `notes/hong/20270117_graphrag-vs-vectorrag.md` |
 | 실험 폴더 | `experiments/<이름>/YYYYMMDD_주제/` | `experiments/hong/20270117_graphrag-vs-vectorrag/` |
-| 슬라이드 | `slides/YYYYMMDD_이름_주제.pdf` | `slides/20270124_hong_graphrag.pdf` |
+| 발표 자료 (선택) | `slides/YYYYMMDD_이름_주제.<확장자>` 또는 같은 이름의 폴더 | `slides/20270124_hong_graphrag.pdf`, `slides/20270124_hong_graphrag/index.html` |
 
 - 날짜는 노트를 올리는 날(주제를 마친 날) 기준입니다.
 - 파일명은 **영문 소문자, 숫자, 하이픈(-)**만 씁니다. 한글 파일명은 Git에서 깨져 보이는 경우가 많습니다. 본문은 한글로 씁니다.
@@ -49,8 +49,9 @@ slides/                                본 발표 PDF
 | 주제 끝 (위클리 미팅 전날까지) | [양식](./templates/topic-note.md)으로 쓴 노트와 코드를 업로드 |
 | 위클리 미팅 후 | 노트 5번 섹션 "받은 질문 · 피드백" 채우기 |
 | 마무리 | Issue에 노트 링크를 남기고 Close |
-| 본 발표를 했다면 | `slides/`에 PDF 올리고 README 발표 아카이브 표에 한 줄 추가 |
+| 본 발표를 했다면 | README 발표 아카이브 표에 한 줄 추가. 발표 자료를 만들었다면 `slides/`에 올리거나 링크 |
 
+- 발표 자료는 **권장 사항**입니다. 노트 md만으로 발표해도 되고, 만든다면 형식은 자유입니다 (PDF, PPT, HTML, Colab 시연 등). 자세한 내용은 [slides/README.md](./slides/README.md)를 참고하세요.
 - 2주 넘게 이어 가는 주제는 새 노트를 만들고, 이전 노트를 1번 섹션 "읽은 논문" 옆에 링크합니다.
 - 노트는 같은 파일을 계속 고쳐도 됩니다. 이전 버전은 Git 기록에 남습니다.
 
