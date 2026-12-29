@@ -43,7 +43,7 @@
 DLPR-NLP-Wiki/
 ├── notes/<이름>/          주제노트 (YYYYMMDD_주제.md), 이미지는 notes/<이름>/img/
 ├── experiments/<이름>/    실험 코드 (노트와 같은 이름의 폴더)
-├── slides/                본 발표 자료 (선택, PDF·PPT·HTML 등 형식 자유)
+├── slides/                본 발표 자료 (발표자 필수, PDF·PPT·HTML 등 형식 자유)
 ├── templates/             주제노트 양식
 └── archive/               1~7기 리뷰 목록 등 참고 자료
 ```
