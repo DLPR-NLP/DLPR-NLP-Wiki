@@ -10,7 +10,7 @@
 
 ## 운영 규칙
 
-1. **주제 정하기**: 각자 1~2주 단위로 주제를 하나 정합니다. 2024년 이후 논문을 중심으로 하고, [1~7기 리뷰 목록](./archive/past-reviews.md)에서 이전 기수가 다룬 관련 발표를 참고합니다. 정한 주제는 [Issue](https://github.com/DLPR-NLP/DLPR-NLP-Wiki/issues/new/choose)로 등록합니다.
+1. **주제 정하기**: 각자 주제를 하나 정합니다. 2024년 이후 논문을 중심으로 하고, [1~7기 리뷰 목록](./archive/past-reviews.md)에서 이전 기수가 다룬 관련 발표를 참고합니다. 정한 주제는 [Issue](https://github.com/DLPR-NLP/DLPR-NLP-Wiki/issues/new/choose)로 등록합니다.
 2. **노트 작성**: [주제노트 양식](./templates/topic-note.md)으로 작성해 `notes/<내 이름>/`에 올립니다. 유형은 셋 중 하나를 고릅니다.
    - ① 가설 + 코드 수정 · ② 논문·주제 비교 · ③ 실험 설계·검증
 3. **본 발표**: 순번제로 진행합니다.

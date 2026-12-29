@@ -1,5 +1,5 @@
 name: "주제 등록"
-description: "1~2주 동안 다룰 주제를 등록합니다. 노트를 올리면 링크를 남기고 Close 해 주세요."
+description: "다룰 주제를 등록합니다. 노트를 올리면 링크를 남기고 Close 해 주세요."
 title: "[주제] "
 labels: ["topic"]
 body:
