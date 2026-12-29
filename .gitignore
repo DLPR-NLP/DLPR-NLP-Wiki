@@ -1,0 +1,47 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 모델 체크포인트·대용량 산출물
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+checkpoints/
+outputs/
+wandb/
+mlruns/
+
+# 데이터
+data/
+datasets/
+*.parquet
+*.arrow
+
+# 논문 원본 PDF (slides/의 발표 PDF는 허용)
+*.pdf
+!slides/*.pdf
+
+# 발표 원본
+*.pptx
+*.key
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS·에디터
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
